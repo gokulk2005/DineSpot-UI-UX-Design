@@ -1,26 +1,38 @@
-# DineSpot-UI-UX-Design
-Restaurant table-booking mobile app UI/UX design created in Figma
+# DineSpot
 
-A mobile app UI/UX design that helps people discover restaurants and book a table. Designed in Figma as part of the CodeAlpha UI/UX Design Internship.
+*Relax & Enjoy the View*
 
-✨ Features
-Splash, login and sign-up screens
-Home screen with search, cuisine categories, nearby restaurants and offers
-Explore screen with filters for rating, price, distance and opening status
-Restaurant details with popular dishes, amenities and reviews
-Table booking payment (card, UPI, Google Pay, net banking or at the venue)
-Booking confirmation
-Favourites, including an empty state
-User profile and settings
-🔗 Design Links
-Low-fidelity wireframes
-High-fidelity design
-Clickable prototype
-All screens (PDF)
-🛠️ Tool
+A restaurant discovery and table booking mobile app UI design, made in Figma.
 
-Figma
+## About
 
-📌 Note
-I also share the case study for my project in UI designing.
-This is a design project. Restaurant, user and payment details shown are sample data.
+DineSpot helps users find nearby restaurants, compare them, and book a table easily. This project includes wireframes and high-fidelity screens.
+
+## Screens
+
+- Login
+- Create Account
+- Home
+- Search Results
+- Restaurant Details
+- Explore Restaurants
+- Profile
+
+## Features
+
+- Login and sign up (Google and Apple options)
+- Search and filter by cuisine, rating, price and distance
+- Restaurant cards with rating, distance and price
+- Book Table button
+- Bottom navigation (Home, Explore, Bookings, Favorites, Profile)
+
+## Design
+
+- **Colors:** Cream background, orange (#F47B20) buttons, dark navy text
+- **Fonts:** Script font for the logo, bold sans-serif for headings
+- **Tool:** Figma
+
+
+## Author
+
+Gokul K - [GitHub](https://github.com/gokulk2005) | [LinkedIn](https://linkedin.com/in/gokul-k-2005-web)
