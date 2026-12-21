@@ -1,7 +1,7 @@
-# DineSpot
+🍽️ DineSpot
+<p align="center"> <i>Relax &amp; Enjoy the View</i><br> A restaurant discovery and table booking mobile app UI design, made in Figma.<br> <a href="[your Figma prototype link]">👉 View Figma Prototype</a> </p>
 
-*Relax & Enjoy the View*
-
+DineSpot Cover
 A restaurant discovery and table booking mobile app UI design, made in Figma.
 
 ## About
