@@ -22,5 +22,5 @@ All screens (PDF)
 Figma
 
 📌 Note
-
+I also share the case study for my project in UI designing.
 This is a design project. Restaurant, user and payment details shown are sample data.
